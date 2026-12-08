@@ -1,6 +1,6 @@
 /* Wanderers Inn palette: shared blue-teal + brown family with Wanderers Lab */
-:root,[data-theme="light"]{--color-bg:#f8f4ec;--color-surface-offset:#efe6d8;--color-brass:#8c4a2f;--color-brass-soft:#f0dccf}
-[data-theme="dark"]{--color-brass:#d08c68;--color-brass-soft:#33211a}
+:root[data-theme="light"]{--color-bg:#f8f4ec;--color-surface:#fbf8f1;--color-surface-offset:#efe6d8;--color-border:#d9d1c1;--color-text:#28251d;--color-text-muted:#4a463e;--color-text-faint:#625e55;--color-primary-highlight:#d3e6e5;--color-brass:#8c4a2f;--color-brass-soft:#f0dccf}
+:root[data-theme="dark"]{--color-bg:#171614;--color-surface:#1c1b19;--color-surface-offset:#252320;--color-border:#393836;--color-text:#dfddd8;--color-text-muted:#b1aea7;--color-text-faint:#8f8b84;--color-brass:#d08c68;--color-brass-soft:#33211a}
 .eyebrow{color:#6b3620}
 [data-theme="dark"] .eyebrow{color:var(--color-brass)}
 .hero-inner{background:radial-gradient(circle at 82% 18%,rgba(140,74,47,.55),transparent 40%),radial-gradient(circle at 12% 88%,rgba(1,105,111,.55),transparent 45%),linear-gradient(160deg,#10303a 0%,#2b1d16 100%)}
