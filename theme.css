@@ -1,0 +1,7 @@
+/* Wanderers Inn palette: shared blue-teal + brown family with Wanderers Lab */
+:root,[data-theme="light"]{--color-bg:#f8f4ec;--color-surface-offset:#efe6d8;--color-brass:#8c4a2f;--color-brass-soft:#f0dccf}
+[data-theme="dark"]{--color-brass:#d08c68;--color-brass-soft:#33211a}
+.eyebrow{color:#6b3620}
+[data-theme="dark"] .eyebrow{color:var(--color-brass)}
+.hero-inner{background:radial-gradient(circle at 82% 18%,rgba(140,74,47,.55),transparent 40%),radial-gradient(circle at 12% 88%,rgba(1,105,111,.55),transparent 45%),linear-gradient(160deg,#10303a 0%,#2b1d16 100%)}
+.step-number{background:var(--color-brass-soft);color:var(--color-brass)}
