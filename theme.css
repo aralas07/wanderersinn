@@ -5,3 +5,4 @@
 [data-theme="dark"] .eyebrow{color:var(--color-brass)}
 .hero-inner{background:radial-gradient(circle at 82% 18%,rgba(140,74,47,.55),transparent 40%),radial-gradient(circle at 12% 88%,rgba(1,105,111,.55),transparent 45%),linear-gradient(160deg,#10303a 0%,#2b1d16 100%)}
 .step-number{background:var(--color-brass-soft);color:var(--color-brass)}
+.brand-mark{width:48px;height:48px}
