@@ -6,3 +6,7 @@
 .hero-inner{background:radial-gradient(circle at 82% 18%,rgba(140,74,47,.55),transparent 40%),radial-gradient(circle at 12% 88%,rgba(1,105,111,.55),transparent 45%),linear-gradient(160deg,#10303a 0%,#2b1d16 100%)}
 .step-number{background:var(--color-brass-soft);color:var(--color-brass)}
 .brand-mark{width:48px;height:48px}
+/* Hero sub: wider measure + balanced wrapping for an even 3-line block */
+.lede{max-width:52ch;text-wrap:balance}
+/* Hero tagline styled as a quote (hero background is dark in both themes) */
+.hero-quote{margin:1.5rem 0 0;max-width:36ch;font-family:var(--font-display);font-style:italic;font-size:var(--text-lg);line-height:1.4;color:#e6b08c;text-shadow:0 2px 6px rgba(0,0,0,.45);text-wrap:balance}
