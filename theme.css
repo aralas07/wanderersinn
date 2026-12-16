@@ -12,7 +12,8 @@
 /* Hero tagline styled as a quote (hero background is dark in both themes) */
 .hero-quote{margin:1.5rem 0 0;max-width:36ch;font-family:var(--font-display);font-style:italic;font-size:var(--text-lg);line-height:1.4;color:#e6b08c;text-shadow:0 2px 6px rgba(0,0,0,.45);text-wrap:balance}
 /* About: portrait beside the text on desktop, stacked on small screens */
-.about-layout{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:2rem;align-items:start}
+.about-layout{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:2rem;align-items:start}
 .about-layout .about-grid{grid-template-columns:1fr}
+.about-layout .card p{max-width:none}
 .about-portrait{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:16px;border:1px solid var(--color-border);box-shadow:0 8px 24px rgba(0,0,0,.18)}
 @media (max-width:760px){.about-layout{grid-template-columns:1fr}.about-portrait{max-width:220px}}
